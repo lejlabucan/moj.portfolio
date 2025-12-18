@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lejla Bucan | Portfolio Projekat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="#pocetna" class="back-to-top" id="scrollTopBtn">↑</a>
+
+    <header class="main-header">
+        <div class="nav-container">
+            <div class="brand-logo">LEJLA</div>
+            
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </label>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#pocetna" class="nav-link">Početna</a></li>
+                    <li class="nav-item"><a href="#omeni" class="nav-link">O meni</a></li>
+                    <li class="nav-item"><a href="#vjestine" class="nav-link">Vještine</a></li>
+                    <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#projekti" class="nav-link">Projekti</a></li>
+                    <li class="nav-item"><a href="#galerija" class="nav-link">Galerija</a></li>
+                    <li class="nav-item"><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="pocetna" class="hero-section">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <span class="hero-badge">Web Portfolio</span>
+                <h1 class="hero-title">Ja sam <span>Lejla</span><br>Web Developer</h1>
+                <p class="hero-para">
+                    Dobrodošli u moj kreativni prostor. Ja sam studentica fokusirana na razvoj 
+                    modernih, responzivnih i estetski privlačnih web rješenja.
+                </p>
+                <div class="hero-action">
+                    <a href="#projekti" class="cta-button">Istraži radove</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-frame">
+                    <img src="logo.jpg" alt="Lejla Bucan">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="omeni" class="about-section">
+        <div class="content-container">
+            <h2 class="section-heading">O meni</h2>
+            <div class="about-grid">
+                <div class="about-bio">
+                    <p class="bio-text">Moje ime je Lejla. Kao studentica, trudim se da stalno usavršavam svoje vještine u oblasti front-end programiranja i grafičkog dizajna.</p>
+                </div>
+                <div class="about-highlight">
+                    <div class="quote-card">
+                        <p class="quote-text">"Dizajn nije samo ono što vidite, već ono što osjećate dok koristite proizvod."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vjestine" class="skills-section">
+        <div class="content-container">
+            <h2 class="section-heading">Tehničke Vještine</h2>
+            <div class="skills-container">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3</div>
+                <div class="skill-item">Responsive Design</div>
+                <div class="skill-item">UI/UX Layout</div>
+                <div class="skill-item">Adobe Photoshop</div>
+                <div class="skill-item">Literatura</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog-section">
+        <div class="content-container">
+            <h2 class="section-heading">Moj Blog</h2>
+            <div class="blog-posts-wrapper">
+                <article class="post-card anim-card-1">
+                    <div class="post-img-container"><img src="rad5.jpg" class="post-img"></div>
+                    <div class="post-body">
+                        <h3 class="post-title">Prvi koraci u kodu</h3>
+                        <p class="post-excerpt">Istraživanje svijeta HTML-a i CSS-a kroz studentske projekte. Put svakog developera započinje razumijevanjem temelja: HTML-a kao kostura i CSS-a kao kože svakog web projekta.</p>
+                    </div>
+                </article>
+                <article class="post-card anim-card-2">
+                    <div class="post-img-container"><img src="rad6.jpg" class="post-img"></div>
+                    <div class="post-body">
+                        <h3 class="post-title">Važnost UI dizajna</h3>
+                        <p class="post-excerpt">Zašto je korisnički interfejs ključan za svaku web aplikaciju? Korisnički interfejs (UI) predstavlja most između tehnologije i čovjeka. On direktno utiče na to kako korisnik doživljava brend.</p>
+                    </div>
+                </article>
+                <article class="post-card anim-card-3">
+                    <div class="post-img-container"><img src="rad7.jpg" class="post-img"></div>
+                    <div class="post-body">
+                        <h3 class="post-title">Responzivni web</h3>
+                        <p class="post-excerpt">Kako prilagoditi stranicu svim mobilnim uređajima bez muke? Danas više nije dovoljno da web stranica izgleda dobro samo na monitoru kompjutera. Responsive Design postaje prioritet.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projekti" class="projects-section">
+        <div class="content-container">
+            <h2 class="section-heading">Moji Projekti</h2>
+            <div class="projects-layout">
+                <a href="#proj1" class="project-box">
+                    <img src="rad.jpg" class="project-img">
+                    <div class="project-info"><span>Školski rad - Dan žena</span></div>
+                </a>
+                <a href="#proj2" class="project-box">
+                    <img src="rad2.jpg" class="project-img">
+                    <div class="project-info"><span>Poster Dizajn</span></div>
+                </a>
+                <a href="#proj3" class="project-box">
+                    <img src="rad3.jpg" class="project-img">
+                    <div class="project-info"><span>Literatura</span></div>
+                </a>
+                <a href="#proj4" class="project-box">
+                    <img src="rad4.jpg" class="project-img">
+                    <div class="project-info"><span>Redizajn projekta</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="galerija" class="gallery-section">
+        <div class="content-container">
+            <h2 class="section-heading">Galerija</h2>
+            <div class="gallery-layout">
+                <a href="#gal1" class="gallery-thumb"><img src="rad8.jpg"></a>
+                <a href="#gal2" class="gallery-thumb"><img src="rad9.jpg"></a>
+                <a href="#gal3" class="gallery-thumb"><img src="rad10.jpg"></a>
+                <a href="#gal4" class="gallery-thumb"><img src="rad11.jpg"></a>
+                <a href="#gal5" class="gallery-thumb"><img src="rad12.jpg"></a>
+                <a href="#gal6" class="gallery-thumb"><img src="rad13.jpg"></a>
+            </div>
+        </div>
+    </section>
+
+    <div id="proj1" class="modal-overlay"><a href="#projekti" class="modal-close">&times;</a><div class="modal-content"><img src="rad.jpg"></div></div>
+    <div id="proj2" class="modal-overlay"><a href="#projekti" class="modal-close">&times;</a><div class="modal-content"><img src="rad2.jpg"></div></div>
+    <div id="proj3" class="modal-overlay"><a href="#projekti" class="modal-close">&times;</a><div class="modal-content"><img src="rad3.jpg"></div></div>
+    <div id="proj4" class="modal-overlay"><a href="#projekti" class="modal-close">&times;</a><div class="modal-content"><img src="rad4.jpg"></div></div>
+    <div id="gal1" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad8.jpg"></div></div>
+    <div id="gal2" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad9.jpg"></div></div>
+    <div id="gal3" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad10.jpg"></div></div>
+    <div id="gal4" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad11.jpg"></div></div>
+    <div id="gal5" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad12.jpg"></div></div>
+    <div id="gal6" class="modal-overlay"><a href="#galerija" class="modal-close">&times;</a><div class="modal-content"><img src="rad13.jpg"></div></div>
+
+    <section id="kontakt" class="contact-section">
+        <div class="content-container">
+            <h2 class="section-heading">Kontaktiraj me</h2>
+            <div class="contact-flex">
+                <div class="contact-details">
+                    <div class="detail-box">
+                        <p>📸 Instagram: <a href="https://www.instagram.com/bxlejla/">@bxlejla</a></p>
+                    </div>
+                    <div class="detail-box">
+                        <p>📘 Facebook: <a href="https://www.facebook.com/bxlejla?locale=hr_HR">Lejla B.</a></p>
+                    </div>
+                    <div class="detail-box">
+                        <p>📧 Email: <a href="mailto:lbucan116@gmail.com">lbucan116@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-form-side">
+                    <form class="main-form">
+                        <input type="text" placeholder="Vaše Ime" class="form-input" required>
+                        <input type="email" placeholder="Vaša Email Adresa" class="form-input" required>
+                        <textarea placeholder="Vaša Poruka" class="form-area" rows="6" required></textarea>
+                        <button type="submit" class="form-submit">Pošalji Upit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-wrap">
+            <p class="copy-text">&copy; 2025 Lejla Bucan - Projekat</p>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/bxlejla/">Instagram</a>
+                <a href="https://www.facebook.com/bxlejla?locale=hr_HR">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
